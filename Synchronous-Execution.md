@@ -1,6 +1,6 @@
 **Single command**
 ```python
-with Shell()as sh:
+with Shell() as sh:
     r = sh.run("Get-Process | Select-Object -First 1 Name")
     assert r.success
 ```
