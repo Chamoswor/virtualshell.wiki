@@ -15,7 +15,6 @@
 - [[Troubleshooting]]
 - [[FAQ]]
 - **Project**
-- [[Contributing]]
 - [[Changelog]]
 - [[Design & Architecture]]
 - [[Benchmarks]]
