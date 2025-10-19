@@ -10,10 +10,9 @@ with Shell() as sh:
 
 **Batch with progress**
 ```python
-# callback receives BatchProgress snapshots
-
 from virtualshell import Shell
 
+# callback receives BatchProgress snapshots
 def on_progress(p):
     print(f"{p.currentCommand}/{p.totalCommands}", "ok" if p.lastResult.success else "fail")
 
