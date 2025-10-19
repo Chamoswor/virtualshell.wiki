@@ -1,5 +1,3 @@
-### Page: API Overview
-
 **Core class**: `virtualshell.Shell`
 
 **Common methods**
