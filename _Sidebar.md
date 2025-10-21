@@ -7,6 +7,8 @@
 - [[Synchronous Execution]]
 - [[Asynchronous Execution]]
 - [[Running Scripts]]
+- [[generate_psobject]]
+- [[[make_proxy]]
 - [[Error Handling]]
 - [[Configuration]]
 - [[Security Notes]]
