@@ -7,6 +7,7 @@
 - [[Synchronous Execution]]
 - [[Asynchronous Execution]]
 - [[Running Scripts]]
+- [Zero Copy Bridge](https://github.com/Chamoswor/virtualshell/blob/main/wiki/Usage/Zero-Copy%20Bridge.md)
 - [generate_psobject](https://github.com/Chamoswor/virtualshell/blob/main/wiki/Usage/generate_psobject.md)
 - [make_proxy](https://github.com/Chamoswor/virtualshell/blob/main/wiki/Usage/make_proxy.md)
 - [[Error Handling]]
